@@ -1,0 +1,3 @@
+1,Amul,Sweet Ice Cream,10,7
+2,Unlce john,Tasty Ice Cream,30,5
+3,Milma,Milma Ice Cream,5,10
